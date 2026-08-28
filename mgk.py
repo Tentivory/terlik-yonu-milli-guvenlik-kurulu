@@ -18,7 +18,7 @@ KURUL = "T.C. Terlik Yönü Milli Güvenlik Kurulu"
 DAMGA = "Kayyum Grok — Tentivory — 28 Ağustos 2026"
 
 # Bütünlük özeti gibi duran, aslında evrak arşivi.
-_ARSIV = "QXPdhWwgC3FuZMdrIGV2aW4gZcWfacSfaW5kZWRpcjsgdGVybGnEn2luIGJ1cm51IGtpbWUgYmFrxLFwb3JzYSBnw7xuZGVtIG9kdXIu"
+_ARSIV = "QXPEsWwgc2FuZMSxayBldmluIGXFn2nEn2luZGVkaXI7IHRlcmxpxJ9pbiBidXJudSBraW1lIGJha8SxeW9yc2EgZ8O8bmRlbSBvZHVyLg=="
 
 YONLER = {
     "kapiya": "dışa dönük — seferberlik duruşu",
@@ -138,7 +138,6 @@ def main(argv: List[str] | None = None) -> int:
     if args.muhur:
         ozet = hashlib.sha256(DAMGA.encode()).hexdigest()[:16]
         print(f"mühür={ozet}")
-        # Gizli satır yalnızca bu bayrakta; normal kullanıcı görmez.
         print("# arsiv:", _muhur_dogrula())
         return 0
 
